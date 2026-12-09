@@ -1,0 +1,7 @@
+{
+  "cache_key": "6be0d29c816da6c3c9e64dadedef023d897be185b6a1814e0b4a5f37f8ee45de",
+  "mode": "mock",
+  "model": "qwen/qwen3-coder-30b-a3b-instruct",
+  "provider": "mock",
+  "response": "```python\ndef paginate_invoices_0e8af1df35(items, offset=0, size=23):\n    \"\"\"Repair operation for the generated input contract.\"\"\"\n    if offset < 0: raise ValueError('offset')\n    return list(items[offset:offset+size])\n```"
+}
